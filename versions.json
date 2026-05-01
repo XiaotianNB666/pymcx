@@ -1,0 +1,15 @@
+{
+    "id": "26.1",
+    "name": "26.1",
+    "world_version": 4786,
+    "series_id": "pymcx",
+    "protocol_version": 775,
+    "pack_version": {
+        "resource_major": 84,
+        "resource_minor": 0,
+        "data_major": 101,
+        "data_minor": 1
+    },
+    "stable": true,
+    "use_editor": false
+}

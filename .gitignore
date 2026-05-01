@@ -1,0 +1,12 @@
+banned-ips.json
+banned-players.json
+eula.txt
+ops.json
+server.properties
+whitelist.json
+allowed_symlinks.txt
+usercache.json
+
+world/
+logs/
+versions/
